@@ -1,4 +1,7 @@
 # Pagina de inicio INF236-2023-2-GRUPO-9 wiki
 
 * [Miembros del equipo](Miembros-del-equipo)
+* [Objetivos y Criterios de éxito](Objetivos-y-Criterios-de-éxito)
+* [Actores relevantes](Actores-relevantes)
 * [Diagrama de contexto](Diagrama-de-contexto)
+* [Modelo de dominio](Modelo-de-dominio)
