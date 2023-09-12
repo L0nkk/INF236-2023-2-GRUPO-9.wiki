@@ -12,4 +12,4 @@
 * Control de acceso
 * Interfaz amigable
 * Historial y reportes
-* Capacitacion personal
+* Capacitación personal
