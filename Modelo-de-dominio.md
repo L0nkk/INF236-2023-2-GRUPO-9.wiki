@@ -1,1 +1,2 @@
-![image](https://github.com/Zurickata/INF236-2023-2-GRUPO-9/assets/120281424/536872c5-2354-48e2-8918-0e23ec0323d1)
+
+![anal5 drawio](https://github.com/Zurickata/INF236-2023-2-GRUPO-9/assets/120281424/318f3dfb-1842-4d68-84ff-8112f74c7d66)
