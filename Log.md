@@ -1,1 +1,1 @@
-12/11/2023 Se añadió conexión con Backend en nueva branch "franco"
+12/11/2023 Respecto a hito 5, se añadió conexión con Backend en nueva branch "franco"
