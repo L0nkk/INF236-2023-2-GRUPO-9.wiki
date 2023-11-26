@@ -5,3 +5,5 @@ El proyecto cumple con varios de los requisitos expresados en las historias de u
 El resultado final tiene carencias por la parte de la visualización de las horas agendadas ya que no cuenta con un buscador y la forma de mostrar las horas podría ser mas amigable que una simple lista.
 
 Atribuimos estas deficiencias en el proyecto principalmente a la falta de tiempo por parte de nuestro equipo.
+
+En resumen el proyecto fue casi un éxito.
