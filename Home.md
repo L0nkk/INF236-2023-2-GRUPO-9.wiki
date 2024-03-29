@@ -6,3 +6,4 @@
 * [Diagrama de contexto](Diagrama-de-contexto)
 * [Modelo de dominio](Modelo-de-dominio)
 * [Diagrama de secuencia](Diagrama-de-secuencia)
+* [Retrospectiva](Retrospectiva)
