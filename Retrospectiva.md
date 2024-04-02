@@ -32,3 +32,28 @@ En primer lugar hay que definir bien el equipo ya que ese es el Alpha menos avan
 En segundo lugar, hay que involucrar mas a los actores interesados en el proyecto. Tener una comunicación clara con el cliente y usuarios impulsará un desarrollo menos errático y más enfocado a lo que en realidad se espera del proyecto.
 
 # Riesgos
+
+Descripción: La comunicación inefectiva entre los miembros del equipo puede ser fatal para el desarrollo del proyecto
+
+Objetivo afectado: etapa de desarrollo
+
+Impacto: alto
+
+Probabilidad de ocurrencia: bajo
+
+Estado del riesgo: no activo
+
+Exposición: medio
+
+
+Descripción: Existe la posibilidad que al tratar errores no se consiga mantener los plazos establecidos por complicaciones en la resolución de estos mismos.
+
+Objetivo afectado: desarrollo/testeo
+
+Impacto: medio
+
+Probabilidad de ocurrencia: medio
+
+Estado del riesgo: no activo
+
+Exposición: medio
