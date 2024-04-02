@@ -33,27 +33,21 @@ En segundo lugar, hay que involucrar mas a los actores interesados en el proyect
 
 # Riesgos
 
+* Riesgo 1:
+
 Descripción: La comunicación inefectiva entre los miembros del equipo puede ser fatal para el desarrollo del proyecto
-
 Objetivo afectado: etapa de desarrollo
-
 Impacto: alto
-
 Probabilidad de ocurrencia: bajo
-
 Estado del riesgo: no activo
-
 Exposición: medio
 
 
+* Riesgo 2:
+
 Descripción: Existe la posibilidad que al tratar errores no se consiga mantener los plazos establecidos por complicaciones en la resolución de estos mismos.
-
 Objetivo afectado: desarrollo/testeo
-
 Impacto: medio
-
 Probabilidad de ocurrencia: medio
-
 Estado del riesgo: no activo
-
 Exposición: medio
