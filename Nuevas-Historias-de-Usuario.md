@@ -1,0 +1,1 @@
+Se han agregado dos nuevas historias de usuario y se trabajara específicamente en la "HU 5 Guardar datos de los pacientes" porque esto ahorraría mucho tiempo a la hora de registrar una hora de un paciente ya ingresado en el sistema.
