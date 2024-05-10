@@ -2,13 +2,15 @@
 
 * Automatización del registro
 * Minimizar errores
-* Optimizar recursos
+* Optimizar la planificación y asignación de horas
 * Mejorar legibilidad
+* Facilitar la gestión y seguimiento de citas
+
 
 ## Criterios de éxito
 
 * Precisión en el agendamiento
-* integridad de los datos
+* Integridad de los datos
 * Control de acceso
 * Interfaz amigable
 * Historial y reportes
