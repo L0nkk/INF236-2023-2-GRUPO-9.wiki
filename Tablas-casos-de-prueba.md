@@ -1,21 +1,21 @@
 Las clase utilizada para las pruebas es:
-cls.datos_hora_bien = {
-            "rut":"12345678-G",
-            "fecha":"2022-11-27",
-            "hora":"[11:00]",
-            "med":"Sanchez",
-            "obs":"Esta mal",
-            "name":"Franco brito",
-            "tipo":"laboratorio"
-        }
-        cls.datos_hora_sin_fecha = {
-            "rut":"12345678-M",
-            "hora":"[11:00]",
-            "med":"Sanchez",
-            "obs":"Esta mal",
-            "name":"Franco brito",
-            "tipo":"laboratorio"
-        }
+`cls.datos_hora_bien = {`
+            `"rut":"12345678-G",`
+            `"fecha":"2022-11-27",`
+            `"hora":"[11:00]",`
+            `"med":"Sanchez",`
+            `"obs":"Esta mal",`
+            `"name":"Franco brito",`
+            `"tipo":"laboratorio"`
+        `}`
+        `cls.datos_hora_sin_fecha = {`
+            `"rut":"12345678-M",`
+            `"hora":"[11:00]",`
+            `"med":"Sanchez",`
+            `"obs":"Esta mal",`
+            `"name":"Franco brito",`
+            `"tipo":"laboratorio"`
+        `}`
 Se utilizó solo una clase debido a que no puedo buscar un paciente si no he pedido la hora primero.
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
