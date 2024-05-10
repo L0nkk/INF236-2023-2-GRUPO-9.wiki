@@ -7,3 +7,4 @@
 * [Modelo de dominio](Modelo-de-dominio)
 * [Diagrama de secuencia](Diagrama-de-secuencia)
 * [Retrospectiva](Retrospectiva)
+* [Tablas casos de prueba](Tablas casos de prueba)
