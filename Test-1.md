@@ -104,3 +104,10 @@ test_buscar_paciente_incorrecto | Se envía una solicitud GET al endpoint de   b
 </body>
 
 </html>
+
+
+Cada prueba envía una solicitud al servidor y verifica la respuesta esperada, asegurando que la aplicación se comporte correctamente. Además, se realiza limpieza después de cada prueba para asegurarse de que el entorno de prueba esté limpio y listo para la próxima ejecución.
+
+
+
+
