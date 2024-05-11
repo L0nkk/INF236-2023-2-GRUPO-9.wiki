@@ -1,4 +1,4 @@
-El sefgundo endpoint que se testea es el de registrar una hora, donde se testea que esto se haga correctamente al igual que se prueba que se puedan borrar adecuadamente.
+El segundo endpoint que se testea es el de registrar una hora, donde se testea que esto se haga correctamente al igual que se prueba que se puedan borrar adecuadamente.
 
 Se utiliza la clase siguiente clase para llevar a cabo las pruebas:
 
