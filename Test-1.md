@@ -1,33 +1,32 @@
-El primer endpoint que se testea es el de registrar una hora, donde se testea que esto se haga correctamente al igual que se prueba que se puedan borrar adecuadamente.
+El primer endpoint que se testea es el de crear paciente, donde se testea que esto se haga correctamente al igual que se prueba que se puedan buscar adecuadamente.
 
 Se utiliza la clase siguiente clase para llevar a cabo las pruebas:
 
 ```py
 def setUpClass(cls):
         #Se setean las urls de ambos endpoints a testear
-        cls.records = "http://localhost:5050/record"
-        #y los datos que se van a utilizar
-        cls.datos_hora_bien = {
+        cls.pacientes = "http://localhost:5050/pacientes"
+        #y los datos que se van a utilizar para caso creacion
+        cls.datos_paciente_bien = {
             "rut":"12345678-G",
-            "fecha":"2022-11-27",
-            "hora":"[11:00]",
-            "med":"Sanchez",
-            "obs":"Esta mal",
-            "name":"Franco brito",
-            "tipo":"laboratorio"
+            "name":"pepe",
+            "createdAt": str(datetime.datetime.now())
         }
-        cls.datos_hora_sin_fecha = {
-            "rut":"12345678-M",
-            "hora":"[11:00]",
-            "med":"Sanchez",
-            "obs":"Esta mal",
-            "name":"Franco brito",
-            "tipo":"laboratorio"
+        cls.datos_paciente_sin_nombre = {
+            "rut": "12345678-M",
+            "createdAt":str(datetime.datetime.now())
         }
 
+        #datos para caso busqueda
+        paciente_a_buscar = {
+            "rut":"12345678-B",
+            "name":"Buscao",
+            "createdAt": str(datetime.datetime.now())
+        }
+        requests.post("http://localhost:5050/pacientes", json=paciente_a_buscar)
 ```
 
-Corresponden al archivo test_record.
+Corresponden al archivo test_pacientes.
 
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
