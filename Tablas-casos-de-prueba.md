@@ -11,7 +11,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 href="file:///C:/Users/frand/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
 <link rel=File-List
 href="file:///C:/Users/frand/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-<style>
+
 <!--table
 	{mso-displayed-decimal-separator:"\,";
 	mso-displayed-thousand-separator:"\.";}
@@ -47,114 +47,29 @@ td
 	white-space:nowrap;
 	mso-rotate:0;}
 .xl65
-	{font-weight:700;
-	font-style:italic;
-	text-align:center;
-	border:.5pt solid windowtext;}
+	{vertical-align:top;
+	white-space:normal;}
 .xl66
 	{font-weight:700;
-	border:.5pt solid windowtext;}
-.xl67
-	{font-weight:700;
 	vertical-align:middle;
-	border:.5pt solid windowtext;
 	white-space:normal;}
-.xl68
-	{vertical-align:top;
-	border:.5pt solid windowtext;
-	white-space:normal;}
+.xl67
+	{font-weight:700;}
 -->
-</style>
+
 </head>
 
 <body link="#467886" vlink="#96607D">
 
 
-Test_records
---
 Test | Inputs | Salidas | Contexto de ejecución
-test_crear_paciente_correcto | Se   envía una solicitud POST al endpoint de creación de pacientes con los datos   de un paciente válido (datos_paciente_bien). | Se   espera un código de estado de respuesta 204, indicando que la solicitud fue   exitosa y que no hay contenido para devolver. | Se verifica que la solicitud se haya   realizado correctamente y que el paciente se haya creado en la base de datos.   Se limpian los registros creados en la base de datos después de la prueba.
-test_buscar_paciente_correcto | Se envía una   solicitud GET al endpoint de búsqueda de pacientes con el ID de un paciente   existente ('12345678-B'). | Se espera que   el contenido de la respuesta no sea igual a 'Not found', lo que indica que se   encontró el paciente. | Se verifica   que se haya encontrado el paciente en la base de datos. No se esperan cambios   en la base de datos. Se limpian los registros creados en la base de datos   después de la prueba.
-test_buscar_paciente_incorrecto | Se envía una   solicitud GET al endpoint de búsqueda de pacientes con un ID de paciente que   no existe ('12345678-NOEXISTO'). | Se espera que   el contenido de la respuesta sea igual a 'Not found', lo que indica que el   paciente no se encontró. | Se verifica   que no se haya encontrado el paciente en la base de datos. No se esperan   cambios en la base de datos. Se limpian los registros creados en la base de   datos después de la prueba.
+-- | -- | -- | --
+test_crear_paciente_correcto | Se envía una solicitud POST al   endpoint de creación de pacientes con los datos de un paciente válido   (datos_paciente_bien). | Se espera un código de estado de   respuesta 204, indicando que la solicitud fue exitosa y que no hay contenido   para devolver. | Se verifica que la solicitud se haya   realizado correctamente y que el paciente se haya creado en la base de datos.   Se limpian los registros creados en la base de datos después de la prueba.
+test_buscar_paciente_correcto | Se envía una solicitud GET al endpoint de   búsqueda de pacientes con el ID de un paciente existente ('12345678-B'). | Se espera que el contenido de la respuesta no   sea igual a 'Not found', lo que indica que se encontró el paciente. | Se verifica que se haya encontrado el   paciente en la base de datos. No se esperan cambios en la base de datos. Se   limpian los registros creados en la base de datos después de la prueba.
+test_buscar_paciente_incorrecto | Se envía una solicitud GET al endpoint de   búsqueda de pacientes con un ID de paciente que no existe   ('12345678-NOEXISTO'). | Se espera que el contenido de la respuesta   sea igual a 'Not found', lo que indica que el paciente no se encontró. | Se verifica que no se haya encontrado el   paciente en la base de datos. No se esperan cambios en la base de datos. Se   limpian los registros creados en la base de datos después de la prueba.
 
 
 
 </body>
 
 </html>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
