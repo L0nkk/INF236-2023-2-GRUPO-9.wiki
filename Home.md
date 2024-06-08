@@ -8,3 +8,4 @@
 * [Diagrama de secuencia](Diagrama-de-secuencia)
 * [Retrospectiva](Retrospectiva)
 * [Tablas casos de prueba](Tablas-casos-de-prueba)
+* [Evaluación de Arquitectura](Evaluación-de-Arquitectura)
